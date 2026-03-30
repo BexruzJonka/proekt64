@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface Task</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col items-start p-12 gap-10 font-sans">
+
+    <div class="flex items-center gap-4">
+        <input type="number" id="numberInput" placeholder="Enter your number" 
+               class="bg-[#D1D1D1] text-black px-6 py-2 rounded-full w-72 outline-none text-lg">
+        <button id="sendBtn" class="bg-[#2D2D2D] hover:bg-[#3D3D3D] px-8 py-2 rounded-full font-bold text-lg transition-colors">
+            Send
+        </button>
+    </div>
+
+    <div class="bg-[#1E1E1E] flex items-center justify-between w-96 px-10 py-6 rounded-[40px] shadow-2xl">
+        <button id="minusBtn" class="text-5xl font-light text-[#D1D1D1] hover:text-white transition-all active:scale-90 select-none">-</button>
+        <span id="counterValue" class="text-7xl font-bold text-[#C82E2E] transition-colors">19</span>
+        <button id="plusBtn" class="text-5xl font-light text-[#D1D1D1] hover:text-white transition-all active:scale-90 select-none">+</button>
+    </div>
+
+    <div class="flex items-center gap-6">
+        <span class="text-5xl font-semibold">Select color</span>
+        <div class="relative w-20 h-10 border-[6px] border-[#A1A1A1] flex items-center justify-center">
+            <input type="color" id="colorPicker" value="#C82E2E" 
+                   class="absolute inset-0 w-full h-full cursor-pointer opacity-0">
+            <div id="colorPreview" class="w-full h-full bg-[#C82E2E]"></div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
